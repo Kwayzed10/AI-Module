@@ -1,1 +1,0 @@
-print("Hello AI. Today I had a intro to AI")
